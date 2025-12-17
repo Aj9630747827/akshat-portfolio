@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+.btn {
+  @apply px-6 py-3 rounded-xl font-semibold transition-all duration-300;
+}
+
+.btn-primary {
+  @apply bg-primary text-black hover:scale-105;
+}
+
+.btn-outline {
+  @apply border border-white/20 hover:bg-white/10;
+}
